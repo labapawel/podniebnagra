@@ -1,4 +1,7 @@
-import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { FormsModule } from '@angular/forms';
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 
 import { StartGryComponent } from './start-gry.component';
 
@@ -6,12 +9,14 @@ describe('StartGryComponent', () => {
   let component: StartGryComponent;
   let fixture: ComponentFixture<StartGryComponent>;
 
-  beforeEach(async(() => {
-    TestBed.configureTestingModule({
-      declarations: [ StartGryComponent ]
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      declarations: [ StartGryComponent ],
+      imports: [FormsModule],
+      providers: [provideHttpClient(), provideHttpClientTesting()]
     })
     .compileComponents();
-  }));
+  });
 
   beforeEach(() => {
     fixture = TestBed.createComponent(StartGryComponent);

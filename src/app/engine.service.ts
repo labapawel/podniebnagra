@@ -2,8 +2,7 @@ import { HttpClient } from "@angular/common/http";
 import { Injectable } from "@angular/core";
 import { ChmurkaComponent } from "./chmurka/chmurka.component";
 import { BehaviorSubject } from "rxjs";
-import * as moment from "moment";
-import { ReturnStatement } from "@angular/compiler";
+import moment from 'moment';
 
 @Injectable({
   providedIn: "root"

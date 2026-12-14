@@ -2,6 +2,7 @@ import { EngineService } from './../engine.service';
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-start-gry',
   templateUrl: './start-gry.component.html',
   styleUrls: ['./start-gry.component.less']

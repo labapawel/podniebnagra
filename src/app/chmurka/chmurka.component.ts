@@ -2,6 +2,7 @@ import { EngineService } from './../engine.service';
 import { Component, OnInit, Output, Input } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-chmurka',
   templateUrl: './chmurka.component.html',
   styleUrls: ['./chmurka.component.less']

@@ -1,10 +1,11 @@
 import { EngineService } from './../engine.service';
 import { Component, OnInit } from '@angular/core';
-import * as moment from 'moment';
+import moment from 'moment';
 
 
 
 @Component({
+  standalone: false,
   selector: 'app-head',
   templateUrl: './head.component.html',
   styleUrls: ['./head.component.less']

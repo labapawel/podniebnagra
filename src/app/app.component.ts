@@ -1,8 +1,8 @@
 import { EngineService } from "./engine.service";
 import { Component, OnInit } from "@angular/core";
-import { element } from "@angular/core/src/render3";
 
 @Component({
+  standalone: false,
   selector: "app-root",
   templateUrl: "./app.component.html",
   styleUrls: ["./app.component.less"]
